@@ -1,0 +1,4 @@
+VXNQR PRO MAX
+Version: 3.0
+Platform: Android 11+
+Build status: Not yet verified by CI
